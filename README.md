@@ -2,9 +2,9 @@
 
 ## 1. Thông tin sinh viên
 
-- Họ tên:
-- Mã sinh viên:
-- Lớp:
+- Họ tên: Hạng A Vinh
+- Mã sinh viên: 2400166
+- Lớp: K4818 - CNTT1
 - Học phần: Linux và lập trình mã nguồn mở
 
 ## 2. Môi trường thực hành
